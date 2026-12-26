@@ -1,0 +1,32 @@
+[
+  {
+    "id": "10241932",
+    "titre": "La Passerelle - Les noces en herbe",
+    "date": "2027-01-06T09:30:00+00:00",
+    "url": "https://billetterie.fleurylesaubrais.fr/agenda/329-LES-NOCES-EN-HERBES",
+    "statut": "a_verifier",
+    "dateCorrespondante": true,
+    "heureCorrespondante": false,
+    "plateformeBilletterie": false
+  },
+  {
+    "id": "54512842",
+    "titre": "Les Rois de France à Orléans",
+    "date": "2027-01-06T14:00:00+00:00",
+    "url": "https://reservation.tourisme-orleansmetropole.com/les-rois-de-france-a-orleans.html",
+    "statut": "a_verifier",
+    "dateCorrespondante": false,
+    "heureCorrespondante": false,
+    "plateformeBilletterie": false
+  },
+  {
+    "id": "70739940",
+    "titre": "La Passerelle - David Castello Lopez",
+    "date": "2027-01-07T19:30:00+00:00",
+    "url": "https://billetterie.fleurylesaubrais.fr/agenda/334-DAVID-CASTELLO-LOPES",
+    "statut": "a_verifier",
+    "dateCorrespondante": true,
+    "heureCorrespondante": false,
+    "plateformeBilletterie": false
+  }
+]
